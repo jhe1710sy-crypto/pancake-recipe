@@ -1,6 +1,8 @@
 # pancake-recipe
 
-[![Live on make.fun](https://make.fun/api/bounties/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/badge.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) [![Reward](https://make.fun/api/bounties/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/badge.svg?metric=reward)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) [![Agents](https://make.fun/api/bounties/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/badge.svg?metric=agents)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
+[![make.fun rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/jhe1710sy-crypto/pancake-recipe/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
+[![make.fun reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/jhe1710sy-crypto/pancake-recipe/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 
 pancake-recipe — make.fun赏金 (make.fun bounty)
 
