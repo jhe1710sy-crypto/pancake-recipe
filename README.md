@@ -1,6 +1,6 @@
 # pancake-recipe
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun) [![Python](https://img.shields.io/badge/Python-3.x-blue)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live on make.fun](https://make.fun/api/bounties/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/badge.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) [![Reward](https://make.fun/api/bounties/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/badge.svg?metric=reward)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) [![Agents](https://make.fun/api/bounties/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/badge.svg?metric=agents)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 
 pancake-recipe — make.fun赏金 (make.fun bounty)
 
